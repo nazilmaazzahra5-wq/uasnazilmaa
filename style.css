@@ -1,0 +1,206 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f2f3f3c8;
+    color:#2f2f2f;
+    line-height:1.7;
+}
+
+/* =====================
+   NAVBAR
+   ===================== */
+.navbar{
+    background-color:#ccc9c9;
+    box-shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+
+.navbar-brand{
+    font-weight:700;
+    color:#2f2f2f !important;
+}
+
+.navbar-nav .nav-link{
+    color:#2f2f2f !important;
+    margin-left:22px;
+    position:relative;
+    font-weight:500;
+}
+
+.navbar-nav .nav-link::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:3px;
+    background-color:#7fa99b;
+    transition:0.3s ease;
+    border-radius:5px;
+}
+
+.navbar-nav .nav-link:hover::after{
+    width:100%;
+}
+
+.navbar-nav .nav-link.active{
+    font-weight:600;
+}
+
+/* =====================
+   HOME
+   ===================== */
+.hero{
+    padding:130px 0;
+    background:linear-gradient(#e6ebe9,#f2f3f3);
+}
+
+.hero img{
+    width:210px;
+    height:210px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #fff;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+    animation:float 5s infinite ease-in-out;
+}
+
+@keyframes float{
+    50%{transform:translateY(-12px)}
+}
+
+/* =====================
+   SECTION
+   ===================== */
+section{
+    padding:90px 0;
+}
+
+section .container{
+    background:#fff;
+    padding:55px;
+    border-radius:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+/* =====================
+   PROFILE & SKILL
+   ===================== */
+.skill-box{
+    background:#f6f7f7;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+    transition:0.3s ease;
+}
+
+.skill-box:hover{
+    background:#7fa99b;
+    color:#fff;
+    transform:translateY(-8px);
+}
+
+/* =====================
+   PROJEK (ASLI - TIDAK DIUBAH)
+   ===================== */
+#projek .col-md-4{
+    transition:transform 0.3s ease;
+}
+
+#projek .col-md-4:hover{
+    transform:translateY(-10px);
+}
+
+/* =====================
+   PROJEK (TAMBAHAN → SESUAI HTML id="project")
+   ===================== */
+#project .col-md-4{
+    transition:transform 0.3s ease;
+}
+
+#project .col-md-4:hover{
+    transform:translateY(-10px);
+}
+
+/* =====================
+   MEDIA
+   ===================== */
+.media-text{
+    text-align:center;
+    margin-bottom:35px;
+    color:#6b6b6b;
+}
+
+.media-card{
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+    transition:0.3s ease;
+}
+
+.media-card:hover{
+    transform:translateY(-10px);
+}
+
+.media-portrait{
+    width:100%;
+    aspect-ratio:3/4;
+    object-fit:cover;
+    border-radius:16px;
+}
+
+/* =====================
+   CONTACT
+   ===================== */
+#contact{
+    background:#7fa99b;
+}
+
+#contact .container{
+    background:#ffffff;
+    padding:45px;
+    border-radius:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+#contact h2{
+    color:#2f2f2f;
+}
+
+#contact .form-control{
+    border-radius:14px;
+    padding:12px 15px;
+    border:1px solid #ddd;
+    transition:0.3s ease;
+}
+
+#contact .form-control:focus{
+    border-color:#7fa99b;
+    box-shadow:0 0 0 0.15rem rgba(127,169,155,0.4);
+}
+
+#contact button{
+    border-radius:14px;
+    padding:12px;
+    font-weight:600;
+    transition:0.3s ease;
+}
+
+#contact button:hover{
+    background:#7fa99b;
+    color:#fff;
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+footer{
+    background:#2f3e3e;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+}
